@@ -150,12 +150,13 @@ Filenames will vary:
 		   or replicants a variation in a genome. This file needs to export out into an GFA viewer, such
 		   as Bandage, in order to view a graph.  
 
-7. <h4> '*_RAxML_Output_Phylogenetic_Tree.phy' </h4>
+7. <h4> '*_RAxML_bestTree.phy' </h4>
 
       * The [Rule RAXML](#RR) will generate 4 files total:
+          *_RAxML_bootstrap.phy , *_RAxML_bestTree.phy, *_RAxML_bipartitionsBranchLabels.phy, *_RAxML_bipartition.phy, *_RAxML_info.log 
 
 			REFER TO DOC '*_NameKey.txt' FOR NAMING OF SPECIES IN FILES
-			* This file will need to be viewed in an external phylogenetic viewer. It contains the best
+			* '*_RAxML_bestTree.phy' will need to be viewed in an external phylogenetic viewer. It contains the best
 			  scoring maximum likely hood from 100 trees, for a DNA alignment, based on an RAxMLHPC 
 			  computing.
 
