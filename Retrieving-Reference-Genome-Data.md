@@ -60,3 +60,11 @@ Open /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/Genomes folder and execut
 
 		bsub -q general  -R 'span[hosts=1] rusage[mem=30GB]' -G compute-tychele -a 'docker(emehinovic72/home:bwp2)' ./wgetfile_VGP.sh
 
+### We also have saved the current set of genomes on a publicly available Globus endpoint at:
+https://app.globus.org/file-manager?origin_id=97668938-bcc8-11eb-9d92-5f1f6f07872f&origin_path=%2F
+
+
+
+
+
+
