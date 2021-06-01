@@ -10,11 +10,11 @@ VGP_ONLY_FILE.txt
 	from ONLY the VGP database. Can be modified or ignored. Users may generate their own file but must change the
 	path file in config to adapt to change.
 
-	User can follow command below  while inside the /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/Genomes folder 
+	User can follow command below  while inside the /ACES/ACES_Pipeline/Genomes folder 
 	to quickly generate file, but user must manually exclude older versions of genomes. User may keep alternative 
 	assemblies of genomes.
 
-	/Genomes$ ls *-unmasked.fa >> /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/VGP_Only_UserFile.txt
+	/Genomes$ ls *-unmasked.fa >> /ACES/ACES_Pipeline/VGP_Only_UserFile.txt
 
 
 ENSEMBL_AND_VGP_TOGETHER_FILE.txt
@@ -23,11 +23,11 @@ ENSEMBL_AND_VGP_TOGETHER_FILE.txt
 	from the VGP database AND '*.dna.toplevel.fa' files from Ensembl pub/release-103 database. Can be modified or
 	ignored. Users may generate their own file but must change the path file in config to adapt to change.
 
-	User can follow command below while inside the /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/Genomes folder
+	User can follow command below while inside the /ACES/ACES_Pipeline/Genomes folder
 	to quickly generate file, but user must manually exclude older versions of genomes. User may keep alternative 
 	assemblies of genomes.
 
-	/Genomes$ ls *.fa >> /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/VGP_And_ENSEMBL_UserFile.txt
+	/Genomes$ ls *.fa >> /ACES/ACES_Pipeline/VGP_And_ENSEMBL_UserFile.txt
 
 
 ENSEMBL_ONLY_FILE.txt
@@ -36,8 +36,8 @@ ENSEMBL_ONLY_FILE.txt
 	from ONLY Ensembl pub/release-103 database. Can be modified or ignored. Users may generate their own file but must
 	change the path file in config to adapt to change.
 
-	User can follow command below  while inside the /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/Genomes folder 
+	User can follow command below  while inside the /ACES/ACES_Pipeline/Genomes folder 
 	to quickly generate file, but user must manually exclude older versions of genomes. User may keep alternative 
 	assemblies of genomes.
 
-	/Genomes$ ls *toplevel.fa >> /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/ENSEMBL_Only_UserFile.txt
+	/Genomes$ ls *toplevel.fa >> /ACES/ACES_Pipeline/ENSEMBL_Only_UserFile.txt
