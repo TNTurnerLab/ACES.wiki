@@ -37,7 +37,7 @@ Please see FILES GIVEN: wgetfile_ * .sh for more information.
 
 
 
-Open /VGP-Conservation-Analysis/VGP_SnakeFile_Pipeline/Genomes folder and execute the following commands:
+Open /ACES/ACES_Pipeline/Genomes folder and execute the following commands:
 
 
 1. Before running either file please make sure file is executable this can be done with:
