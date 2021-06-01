@@ -2,7 +2,7 @@
 **<span style="text-decoration:underline;"><a name="RETRIEVING-VGP-AND-ENSEMBL-FILES"><h3>RETRIEVING VGP AND ENSEMBL FILES</h3></a></span>**
 The files named below will be used to download all files needed for this pipeline. Both files must be put in the same directory.
 
-![Warning](https://github.com/TNTurnerLab/VGP-Conservation-Analysis/blob/master/images/1200px-Warning.svg.png)
+![Warning](https://github.com/TNTurnerLab/ACES/blob/master/images/1200px-Warning.svg.png)
 						
 ***WARNING:***
 
