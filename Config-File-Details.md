@@ -9,6 +9,6 @@
 
 * **dbs:** The file path in which all '*-unmasked.fa' and '*.dna.toplevel.fa' files are located. File path should NOT end with '/'.
 
-* **threshold:** Default value 0.0001. User can input a value to create a maximum threshold for e-value. Recommended to be in decimal format.
+* **threshold:** Default value 0.00001. User can input a value to create a maximum threshold for e-value. Recommended to be in decimal format.
 
-* **queryLengthPer:** Default value at 0.5 or 50%. Value must be in decimal format or value 1. User can input a query length minimum requirement to help eliminate small misalliance sequences produced by BLASTn that have met the required threshold. The pipeline will find both the query input sequence length and the subject sequence length. It will then apply a length minimum requirement, and strands that are smaller than the percent inputted of the query length will not be included in results. This can also be set to 1 to allow for all sequences found by BLASTn and meeting the e-value threshold requirement to be used.
+* **queryLengthPer:** Default value at 0.3 or 30%. Value must be in decimal format or value 1. User can input a query length minimum requirement to help eliminate small misalliance sequences produced by BLASTn that have met the required threshold. The pipeline will find both the query input sequence length and the subject sequence length. It will then apply a length minimum requirement, and strands that are smaller than the percent inputted of the query length will not be included in results. This can also be set to 1 to allow for all sequences found by BLASTn and meeting the e-value threshold requirement to be used.
