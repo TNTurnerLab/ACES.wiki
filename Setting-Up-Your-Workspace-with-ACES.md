@@ -10,6 +10,8 @@ Fill out the name and select the billing project that is selected to your GCP bi
 
 ![](https://github.com/TNTurnerLab/ACES/blob/master/images/make_workspace.png)
 
+### Transfering ACES into your Workspace
+
 To download our .wdl file, go to “WORKFLOWS” tab in your Workspace and click on “Find a Workflow” and then go to “Dockstore”.
 
 ![](https://github.com/TNTurnerLab/ACES/blob/master/images/select_docker_store.png)
@@ -28,4 +30,4 @@ Select the workspace that you created under the "Destination Workspace" drop-dow
 
 You're all set!  You'll then be greeted with the data input screen where you can point fill in all of the data for the config, save and hit "RUN ANALYSIS".
 
-![](https://github.com/TNTurnerLab/ACES/tree/master/images)
+![](https://github.com/TNTurnerLab/ACES/blob/master/images/blank_input_terra.png)
