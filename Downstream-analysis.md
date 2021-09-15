@@ -9,4 +9,4 @@ A second analysis that can be done is using PHAST (http://compgen.cshl.edu/phast
 2. Generate conserved and nonconserved models from the data `phastCons --estimate-trees <file_prefix> <file_prefix>.mod --no-post-probs`
 3. Identify conserved elements using the onserved and nonconserved models `phastCons <ACES MSA ouput> <file_prefix>.cons.mod,<file_prefix>.noncons.mod > <file_prefix>_scores.bed`
 
-The final file, `<file_prefix>_scores.bed`, will contain the locations of conserved elements within you sequence of interest and the log odds score for that sequence being a conserved element. For detailed usage on phastCons see http://compgen.cshl.edu/phast/phastCons-HOWTO.html, this analysis here is based off option 2 from this page.
+The final file, `<file_prefix>_scores.bed`, will contain the locations of conserved elements within you sequence of interest and the log odds score for that sequence being a conserved element. For detailed usage on phastCons see http://compgen.cshl.edu/phast/phastCons-HOWTO.html, this analysis here is based off option 2 from this page and estimates all parameters for the models from the data.
