@@ -1,5 +1,3 @@
-### Reference Genome Downloads
-
 ### Running ZRS_from_Kvon_et_al_2016.fa locally on Kvon_et_al_2016 species.txt list: 
 
 Run times based on a computer with an Intel i7-8700 CPU @ 3.20GHz and 64GB of RAM. 
