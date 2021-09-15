@@ -1,5 +1,3 @@
-# ACES downstream analysis 
-
 ### Bandage plot
 After running ACES, there are multiple files that will be generated that can be used in various downstream analyses. For instance the `.GFA` file can be viewed in Bandage (https://rrwick.github.io/Bandage/) which can give insights about the conservation of your element of interest. For an example of this see Figure 1 of the ACES manuscript. 
 
