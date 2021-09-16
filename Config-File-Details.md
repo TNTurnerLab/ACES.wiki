@@ -11,6 +11,8 @@ This workflow has the following required inputs and their description:
 * "aces.pathToInput": "/path/to/database",
 * "aces.eval": BLAST evalue threshold, as a float (0.0001)
 
+#### Optional input
+
 Here are all of the optional commands.  To include them locally, copy the option into your inputs.json file (i.e "aces.<option_name>":),  and fill in the corresponding value. If you don't want to include them, don't add it to inputs.json.  In the cloud, you just need to fill in the corresponding value in the input table.
 
 The commands are divided into non-BLAST and BLAST related options.  Commands with #BLAST next to them are BLAST or dc-megablast specific options.  You can find more information about that [here](https://www.ncbi.nlm.nih.gov/books/NBK279684/):
