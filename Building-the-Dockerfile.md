@@ -2,7 +2,7 @@
 
 We recommend users utilize our prebuilt Docker image from here:
 
-`docker pull tnturnerlab/vgp_ens_pipeline:latest`
+`docker pull tnturnerlab/vgp_ens_pipeline:wdl`
 
 However, some users may want to build their own image. 
 
