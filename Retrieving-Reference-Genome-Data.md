@@ -1,6 +1,4 @@
 
-**<span style="text-decoration:underline;"><a name="RETRIEVING-VGP-AND-ENSEMBL-FILES"><h3>RETRIEVING VGP AND ENSEMBL FILES</h3></a></span>**
-
 To download the genome database files, you can either use the Google Cloud SDK utilities or through our Globus endpoint link.  If you are going to use the Google SDK, you must have a GCP billing account linked to your Google account.  To download the Google Cloud SDK, follow [the instructions here](https://cloud.google.com/sdk/docs/install).  
 
 The link to our Google bucket is gs://aces_databases.
