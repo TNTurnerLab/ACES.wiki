@@ -9,7 +9,7 @@ This workflow has the following required inputs and their description:
 * "aces.threshold": Query Length Percentage Threshold, as a float (0.3)
 * "aces.query": "/path/to/query.fa",
 * "aces.pathToInput": "/path/to/database",
-* "aces.eval": BLAST evalue threshold, as a float (0.0001)
+* "aces.eval": BLAST evalue threshold, as a float (0.00001)
 
 #### Optional input
 
