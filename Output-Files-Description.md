@@ -1,5 +1,3 @@
-### Output Files Description
-
 Output files, either in the cloud or run locally, will be in files separate files for each task:
 
 * call-grabinput
