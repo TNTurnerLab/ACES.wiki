@@ -7,7 +7,7 @@ This workflow has the following required inputs and their description:
 * "aces.datadb": "/path/to/database_file"
 * "aces.samples_file": "/path/to/list_of_genomes.txt",
 * "aces.threshold": Query Length Percentage Threshold, as a float (0.3)
-* "aces.query": "/path/to/ZRS_from_Kvon_et_al_2016.fa",
+* "aces.query": "/path/to/query.fa",
 * "aces.pathToInput": "/path/to/database",
 * "aces.eval": BLAST evalue threshold, as a float (0.0001)
 
