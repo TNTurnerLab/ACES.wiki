@@ -6,4 +6,7 @@ We recommend users utilize our prebuilt Docker image from here:
 
 However, some users may want to build their own image. 
 
-To build the docker image, users can start with our base Dockerfile located here: https://github.com/TNTurnerLab/ACES/blob/master/Dockerfile. Help on building Docker images can be found here: https://docs.docker.com/get-started
+You can find the Dockerfile in the ACES_wdl_workflow.  You can build it using this command:
+```
+docker build -f ACES/ACES_wdl_workflow/Dockerfile ACES/ACES_wdl_workflow/
+```
