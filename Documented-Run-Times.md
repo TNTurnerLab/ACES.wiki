@@ -11,7 +11,7 @@ Average run time ~20 minutes
 
 Average cost:  ~$0.40 
 
-### ZRS_from_Kvon_et_al_2016.fa on curated VGP and Ensembl Genomes, a total of 392 genomes, in the cloud: 
+### ZRS_from_Kvon_et_al_2016.fa on curated VGP and Ensembl Genomes, a total of 393 genomes, in the cloud: 
 
 Average run time:  ~2 hrs 20 minutes 
 
